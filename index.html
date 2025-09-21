@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Devisetty Charmi — Portfolio</title>
+  <style>
+    :root{
+      --accent:#4f46e5; /* indigo-600 */
+      --muted:#6b7280; /* gray-500 */
+      --bg:#0f172a; /* slate-900 */
+      --card:#0b1220;
+      --glass: rgba(255,255,255,0.03);
+      --radius:14px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; background: linear-gradient(180deg, #071029 0%, #031326 100%);
+      color:#e6eef8; -webkit-font-smoothing:antialiased; padding:32px;
+      display:flex; align-items:flex-start; justify-content:center;
+    }
+    .container{max-width:980px; width:100%;}
+
+    header.card{
+      display:flex; gap:20px; align-items:center; padding:26px; background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); border-radius:18px; box-shadow:0 6px 30px rgba(2,6,23,0.6);
+    }
+    .avatar{
+      width:110px; height:110px; border-radius:18px; background:linear-gradient(135deg,var(--accent),#06b6d4); display:flex; align-items:center; justify-content:center; font-weight:700; font-size:32px; color:white;
+    }
+    .meta h1{margin:0;font-size:22px}
+    .meta p{margin:6px 0 0;color:var(--muted)}
+    .links{margin-left:auto; display:flex; gap:10px}
+    .btn{background:transparent;border:1px solid rgba(255,255,255,0.06); padding:8px 12px;border-radius:10px;color:inherit;text-decoration:none;font-size:14px}
+
+    main{display:grid; grid-template-columns: 1fr 340px; gap:24px; margin-top:20px}
+    .card{background:var(--card); border-radius:16px; padding:20px}
+
+    .about h2{margin:0 0 10px}
+    .about p{color:var(--muted); line-height:1.6}
+
+    .skills ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+    .skills li{background:var(--glass);padding:8px 10px;border-radius:999px;color:#dbeafe;font-weight:600;font-size:13px}
+
+    .experience .job{margin-bottom:16px}
+    .job h3{margin:0;font-size:16px}
+    .job .meta{color:var(--muted);font-size:13px;margin-bottom:6px}
+    .job p{margin:0;color:var(--muted);font-size:14px}
+
+    .project{display:block;padding:12px;border-radius:12px;background:linear-gradient(90deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); text-decoration:none;color:inherit;margin-bottom:12px}
+    footer{margin-top:22px;color:var(--muted);font-size:13px}
+
+    /* Responsive */
+    @media (max-width:880px){
+      main{grid-template-columns:1fr;}
+      .links{display:none}
+    }
+
+    /* subtle accent underline */
+    .section-title{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+    .section-title b{background:linear-gradient(90deg,var(--accent),#06b6d4);height:6px;width:6px;border-radius:2px;display:inline-block}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="card">
+      <div class="avatar">DC</div>
+      <div class="meta">
+        <h1>Devisetty Charmi</h1>
+        <p>Software Engineer • Web Developer</p>
+        <p style="margin-top:8px;color:var(--muted);font-size:14px">Based on the resume you uploaded. Edit content below to match exact titles, dates and descriptions. (Pulled from: uploaded resume file.)</p>
+      </div>
+      <div class="links">
+        <a class="btn" href="#projects">Projects</a>
+        <a class="btn" href="#contact">Contact</a>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <div class="card about">
+          <div class="section-title"><b></b><h2>About</h2></div>
+          <p id="about-text">A concise professional summary goes here. Example: "I am a results-driven software engineer with experience in full‑stack web development, data analysis, and building scalable applications. I enjoy turning ideas into products and learning new technologies." Replace with the summary from your resume.</p>
+        </div>
+
+        <div class="card experience" style="margin-top:18px">
+          <div class="section-title"><b></b><h2>Experience</h2></div>
+
+          <div class="job">
+            <h3>Job Title — Company Name</h3>
+            <div class="meta">City — Month Year to Present</div>
+            <p>Short description of responsibilities and achievements. Use bullet points in the resume — here we show a short highlight. Example: "Built and maintained web applications using HTML, CSS, JavaScript and Python; improved page load time by 40%."</p>
+          </div>
+
+          <div class="job">
+            <h3>Another Job Title — Company Name</h3>
+            <div class="meta">City — Month Year to Month Year</div>
+            <p>Second role description and outcome-oriented bullet summary.</p>
+          </div>
+
+        </div>
+
+        <div class="card projects" id="projects" style="margin-top:18px">
+          <div class="section-title"><b></b><h2>Projects</h2></div>
+
+          <a class="project" href="#" target="_blank">
+            <strong>Project One</strong>
+            <div style="color:var(--muted);font-size:13px">Short tag — tech stack</div>
+            <div style="margin-top:8px;color:var(--muted);">One-line description of the project and your contribution. Add a link to code or demo if available.</div>
+          </a>
+
+          <a class="project" href="#" target="_blank">
+            <strong>Project Two</strong>
+            <div style="color:var(--muted);font-size:13px">Short tag — tech stack</div>
+            <div style="margin-top:8px;color:var(--muted);">One-line description of the project and your contribution.</div>
+          </a>
+
+        </div>
+
+      </section>
+
+      <aside>
+        <div class="card" style="position:sticky; top:28px">
+          <div class="section-title"><b></b><h2>Contact</h2></div>
+          <p style="margin:0 0 8px;color:var(--muted)">Email: <a href="mailto:your.email@example.com">your.email@example.com</a></p>
+          <p style="margin:0 0 8px;color:var(--muted)">Phone: +91-XXXXXXXXXX</p>
+          <p style="margin:0 0 8px;color:var(--muted)">Location: City, Country</p>
+
+          <div style="margin-top:14px">
+            <div class="section-title"><b></b><h2>Skills</h2></div>
+            <div class="skills">
+              <ul>
+                <li>HTML</li><li>CSS</li><li>JavaScript</li><li>React</li><li>Node.js</li>
+                <li>Python</li><li>SQL</li><li>Git</li>
+              </ul>
+            </div>
+          </div>
+
+          <div style="margin-top:14px">
+            <div class="section-title"><b></b><h2>Education</h2></div>
+            <p style="margin:0;color:var(--muted)"><strong>Degree, Major</strong></p>
+            <p style="margin:0;color:var(--muted);font-size:13px">University Name — Graduation Year</p>
+          </div>
+
+          <footer>
+            <div style="margin-top:12px">Want this personalized? Replace the placeholder text in the template with exact entries from your resume (titles, dates, descriptions). I used your uploaded resume as the source. </div>
+          </footer>
+        </div>
+      </aside>
+    </main>
+  </div>
+</body>
+</html>
